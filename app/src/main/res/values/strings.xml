@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DragClickView</string>
+    <string name="screen_title">频道订阅管理</string>
+    <string name="section_subscribed">已订阅</string>
+    <string name="section_subscribed_hint">点击移出 · 长按拖拽排序</string>
+    <string name="section_unsubscribed">未订阅</string>
+    <string name="section_unsubscribed_hint">点击添加至已订阅</string>
+    <string name="min_subscribed_warning">至少要订阅一个频道哦~</string>
+    <string name="empty_unsubscribed">所有频道均已订阅</string>
+    <string name="action_reset">重置</string>
+    <string name="dragging_hint">松手完成排序</string>
+</resources>
